@@ -1,0 +1,19 @@
+# Игнор всего
+*
+
+# Разрешенные
+!.git/
+!.gitignore
+!.obsidian/
+!.obsidian/**
+
+# Exclude Obsidian's workspace cache files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/types.json
+.obsidian/daily-notes.json
+.obsidian/bookmarks.json
+
+# data plugins
+.obsidian/plugins/homepage/data.json
+.obsidian/plugins/iconic/data.json

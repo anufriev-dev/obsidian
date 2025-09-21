@@ -1,0 +1,12 @@
+{
+  "show-checkboxes": true,
+  "new-card-insertion-method": "append",
+  "full-list-lane-width": false,
+  "show-add-list": true,
+  "hide-card-count": false,
+  "move-tags": false,
+  "move-task-metadata": false,
+  "move-dates": false,
+  "tag-colors": [],
+  "link-date-to-daily-note": true
+}

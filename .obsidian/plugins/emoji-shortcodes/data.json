@@ -1,0 +1,32 @@
+{
+  "immediateReplace": true,
+  "suggester": true,
+  "historyPriority": true,
+  "historyLimit": 100,
+  "history": [
+    ":ru:",
+    ":exclamation:",
+    ":page_with_curl:",
+    ":page_facing_up:",
+    ":axe:",
+    ":fire:",
+    ":star:",
+    ":angry:",
+    ":+1:",
+    ":timer_clock:",
+    ":hushed:",
+    ":amphora:",
+    ":salt:",
+    ":ice_cube:",
+    ":1st_place_medal:",
+    ":2nd_place_medal:",
+    ":space_invader:",
+    ":boom:",
+    ":rocket:",
+    ":arrow_backward:",
+    ":art:",
+    ":video_camera:",
+    ":white_check_mark:",
+    ":clock11:"
+  ]
+}
